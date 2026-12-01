@@ -1,0 +1,11 @@
+{
+  "package": "@johorion/magpie-freepi",
+  "name": "magpie-FreePI",
+  "providers": [
+    "freepi"
+  ],
+  "summary": {
+    "en": "free-pi's free model pool at freepi.ai — the plugin handles the ad-based keepalive and streams through, so the old Python proxy is not needed.",
+    "zh": "free-pi（freepi.ai）的免费模型池；广告保活与流式由插件负责，Python 反代不再需要。"
+  }
+}
